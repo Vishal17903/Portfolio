@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Personal portfolio of Vishal Mali, front-end web developer">
+    <link rel="icon" href="vmicon.png">
+    <title>Vishal Mali – Front-End Web Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="bar"></div>
+    <div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="logo" href="#home" aria-label="Vishal Mali, home"><b>V</b>ishal <b>M</b>ali</a>
+                <div class="menu" id="menu"><a href="#home">About</a><a href="#skills">Skills</a><a
+                        href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+                </div>
+                <div style="display:flex;gap:8px"><button class="nb" id="th" type="button"
+                        aria-label="Toggle theme">☾</button><button class="nb" id="burger" aria-label="Open menu"
+                        aria-expanded="false">☰</button></div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home"><i class="sh s1"></i><i class="sh s2"></i><i class="sh s3"></i>
+            <div class="wrap hg">
+                <div>
+                    <span class="hello up">Hello everyone! Welcome to my world</span>
+                    <h1 class="up" style="animation-delay:.1s">This is <b>Vishal</b>,</h1>
+                    <p class="role up" id="role" style="animation-delay:.2s"></p>
+                    <p class="l up" style="animation-delay:.3s">A passionate tech enthusiast and web developer who
+                        enjoys building responsive websites and
+                        user-friendly web applications using HTML, CSS, JavaScript, and Django. Always eager to explore
+                        new technologies,
+                        improve programming skills, and stay updated with the latest industry trends.</p>
+                    <div class="btns up" style="animation-delay:.4s"><a class="btn p" href="#projects">View my
+                            projects</a><a class="btn" href="#contact">Contact me</a></div>
+                    <div class="stats up" style="animation-delay:.5s">
+                        <div><b data-n="3">0</b><span>Projects built</span></div>
+                        <div><b data-n="4">0</b><span>Programming languages</span></div>
+                        <div><b data-n="6">0</b><span>Skill areas</span></div>
+                    </div>
+                    <div class="now up" style="animation-delay:.6s">Always exploring: <b id="now">modern frameworks</b>
+                    </div>
+                </div>
+                <!-- PHOTO: place vishalmali.jpeg in the same folder (your original file name). If it is missing, the initials VM show instead. -->
+                <div class="photo">
+                    <div class="ph" aria-hidden="true"><span>VM</span></div><img src="vishalmali.jpeg"
+                        alt="Photo of Vishal Mali" onerror="this.remove()">
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <div class="wrap">
+                <h2>My technical skills</h2>
+                <p class="sub">Pick a category to see the tools and technologies I use.</p>
+                <div class="skw rv">
+                    <div class="tabs" role="tablist" id="tabs"></div>
+                    <div class="card pane" id="pane" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+        <section id="education">
+            <div class="wrap">
+                <h2>Education</h2>
+                <p class="sub">My academic background.</p>
+                <div class="tl">
+                    <div class="ev rv"><small>Pursuing</small>
+                        <h3>Master of Computer Applications (MCA)</h3>
+                        <p class="ph2">Loyola Academy· 2027</p>
+                        <p>Studying programming, databases, web development and software engineering.</p>
+                    </div>
+                    <div class="ev rv"><small>Completed</small>
+                        <h3>Bachelor’s of Computer Applications (BCA) </h3>
+                        <p class="ph2">FSB Degree College (affiliated to Osmania University)· 2025</p>
+                        <p>Built my foundation in computer science and programming.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="wrap">
+                <h2>Projects</h2>
+                <p class="sub">A few things I have built. Tap Details on any project to learn more.</p>
+                <div class="pgrid">
+                    <article class="card pj rv">
+                        <div class="im" style="--c1:#1d4ed8;--c2:#38bdf8"><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="24" cy="24" r="9" fill="#ffd54a" />
+                                <g stroke="#ffd54a" stroke-width="3" stroke-linecap="round">
+                                    <path d="M24 7v4M24 37v4M7 24h4M37 24h4M12 12l3 3M33 33l3 3M36 12l-3 3M12 36l3-3" />
+                                </g>
+                                <path d="M22 48a9 9 0 0 1 2-17.8A12 12 0 0 1 47 34a7 7 0 0 1-1 14H22z" fill="#fff" />
+                            </svg></div>
+                        <div class="b"><small>Project 1</small>
+                            <h3>Weather Widget</h3>
+                            <p>A weather website where users search for any city and see its current weather. The
+                                background changes to match the conditions.</p>
+                            <div class="acts"><button class="btn p" type="button" data-p="0">Details</button>
+                                <a class="btn" href="https://weathercast-vm.netlify.app/" target="_blank"
+                                    rel="noopener">Live site</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card pj rv" style="transition-delay:0.1s">
+                        <div class="im" style="--c1:#1e3a8a;--c2:#3b82f6"><svg viewBox="0 0 64 64" fill="none"
+                                stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M8 12h8l6 26h26l6-20H18" />
+                                <circle cx="26" cy="50" r="4" fill="#fff" />
+                                <circle cx="44" cy="50" r="4" fill="#fff" />
+                            </svg></div>
+                        <div class="b"><small>Project 2</small>
+                            <h3>Re-Share | E-Commerce</h3>
+                            <p>Re-SHARE(Desktop Applications) is a used-book buying and selling platform that connects
+                                students,
+                                making affordable books accessible while promoting the reuse of educational resources.
+                            </p>
+                            <div class="acts"><button class="btn p" type="button" data-p="1">Details</button>
+                                <a class="btn" href="https://re-share.onrender.com/" target="_blank" rel="noopener">Live
+                                    site</a>
+                            </div>
+
+                        </div>
+                    </article>
+                    <article class="card pj rv" style="transition-delay:0.2s">
+                        <div class="im" style="--c1:#0e7490;--c2:#2563eb"><svg viewBox="0 0 64 64" fill="none"
+                                stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M32 56S8 42 8 25a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 17-24 31-24 31z" />
+                                <path d="M14 31h10l4-8 6 14 4-6h12" />
+                            </svg></div>
+                        <div class="b"><small>Project 3</small>
+                            <h3>TwinCare</h3>
+                            <p>TwinCare is a health-risk prediction platform that uses machine learning to assess
+                                heart disease, diabetes, and hypertension risks and provides personalized health
+                                recommendations with an What-if anaysis.</p>
+                            <div class="acts"><button class="btn p" type="button" data-p="2">Details</button>
+                                <a class="btn" href="https://twincare-vlqy.onrender.com/" target="_blank"
+                                    rel="noopener">Live site</a>
+                            </div>
+
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="wrap">
+                <h2>Contact me</h2>
+                <p class="sub">Let’s connect. Send a message and I’ll get back to you.</p>
+                <div class="ct">
+                    <div class="rv">
+                        <p>You can also find me here:</p>
+                        <div class="soc">
+                            <!-- LinkedIn Profile -->
+                            <a href="https://www.linkedin.com/in/vishal-mali-03aa81271/" target="_blank"
+                                rel="noopener noreferrer" aria-label="LinkedIn">
+
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.74 2.6 4.74 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.75z" />
+                                </svg>
+
+                            </a>
+                            <a href="mailto:vishalmali17903@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 13l7.5-5.9V7L12 12.2z" />
+                                </svg></a>
+                        </div>
+                        <div class="mailrow"><a class="mail"
+                                href="https://mail.google.com/mail/?view=cm&fs=1&to=vishalmali17903%40gmail.com">vishalmali17903@gmail.com</a>
+                            <button class="btn cp" id="copy" type="button">Copy</button>
+                        </div>
+                    </div>
+                    <form class="card rv" id="form" action="https://api.web3forms.com/submit" method="POST" novalidate
+                        style="transition-delay:.1s">
+                        <input type="hidden" name="access_key" value="dce2535b-48c6-4656-9216-2fe9ddc18fcc">
+                        <input type="hidden" name="subject" value="New message from your portfolio">
+                        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+                        <label>Name<input name="name" autocomplete="name"><span class="er"></span></label>
+                        <label>Email<input name="email" type="email" autocomplete="email"><span
+                                class="er"></span></label>
+                        <label>Message<textarea name="message" maxlength="500"></textarea><span class="er"></span><small
+                                class="cc" id="cc">0 / 500</small></label>
+                        <button class="btn p" type="submit">Send message</button>
+                        <div class="ok" id="ok" role="status">Your message is sent. Thank you!</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>© <span id="y"></span> Vishal Mali. Thank you for visiting <i>♥</i></footer>
+    <div id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+        <div class="card box"><button class="x" type="button" aria-label="Close">×</button>
+            <div class="mh"></div>
+            <div class="mi">
+                <h3></h3>
+                <div class="chips"></div>
+                <p></p><a class="btn p" target="_blank" rel="noopener">Visit project</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
